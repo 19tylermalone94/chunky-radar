@@ -26,6 +26,8 @@
 
 Real-time flight radar with pixelated satellite maps, ASCII terrain glyphs, and a CRT-styled interface.
 
+[![Planes over Japan and Korea on the pixel map](.github/screenshot.png)](https://chunky-radar.vercel.app)
+
 ---
 
 ## Features
